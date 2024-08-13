@@ -6,3 +6,4 @@ Custom builds:
   - [30.0.0](https://github.com/CodeYan01/obs-studio/releases/tag/30.0.0.8051)
   - [30.0.2](https://github.com/CodeYan01/obs-studio/releases/tag/30.0.2.8051)
   - [30.1.2](https://github.com/CodeYan01/obs-studio/releases/tag/30.1.2.8051)
+  - [30.2.2](https://github.com/CodeYan01/obs-studio/releases/tag/30.2.2.8051)
